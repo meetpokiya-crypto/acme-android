@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Acme Shop</string>
+
+    <!-- Sign in -->
+    <string name="login_title">Sign in to Acme</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="remember_me">Keep me signed in</string>
+    <string name="sign_in">Sign in</string>
+    <string name="demo_account">Demo account: demo@acme.test / Passw0rd!</string>
+    <string name="error_email_required">Email is required.</string>
+    <string name="error_email_invalid">Enter a valid email address.</string>
+    <string name="error_password_required">Password is required.</string>
+    <string name="error_wrong_credentials">Wrong email or password.</string>
+    <string name="error_locked">Too many attempts. Try again later.</string>
+
+    <!-- Products -->
+    <string name="products_title">Products</string>
+    <string name="welcome_back">Welcome back, %1$s</string>
+    <string name="search_hint">Search products</string>
+    <string name="add_to_cart">Add to cart</string>
+    <string name="out_of_stock">Out of stock</string>
+    <string name="no_results">No products match your search.</string>
+    <string name="added_to_cart">%1$s added to cart.</string>
+    <string name="cart_summary">Cart (%1$d)</string>
+    <string name="menu_cart">Cart</string>
+    <string name="menu_settings">Settings</string>
+    <string-array name="categories">
+        <item>All categories</item>
+        <item>Electronics</item>
+        <item>Home</item>
+        <item>Books</item>
+    </string-array>
+
+    <!-- Cart -->
+    <string name="cart_title">Cart</string>
+    <string name="cart_empty">Your cart is empty.</string>
+    <string name="increase">Increase quantity</string>
+    <string name="decrease">Decrease quantity</string>
+    <string name="remove">Remove</string>
+    <string name="qty_limit">You can buy at most %1$d of one product.</string>
+    <string name="coupon_hint">Coupon code</string>
+    <string name="apply_coupon">Apply</string>
+    <string name="coupon_applied">Coupon %1$s applied.</string>
+    <string name="coupon_invalid">This coupon code is not valid.</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount">Discount</string>
+    <string name="tax">Tax</string>
+    <string name="shipping">Shipping</string>
+    <string name="shipping_free">Free</string>
+    <string name="total">Total</string>
+    <string name="proceed_to_checkout">Proceed to checkout</string>
+
+    <!-- Checkout -->
+    <string name="checkout_title">Checkout</string>
+    <string name="full_name_hint">Full name</string>
+    <string name="address_hint">Shipping address</string>
+    <string name="card_number_hint">Card number</string>
+    <string name="place_order">Place order</string>
+    <string name="error_name_required">Full name is required.</string>
+    <string name="error_address_required">Shipping address is required.</string>
+    <string name="error_card_invalid">Enter a valid card number.</string>
+    <string name="error_card_declined">Your card was declined. Try another card.</string>
+
+    <!-- Order placed -->
+    <string name="order_thanks">Thank you! Your order is placed.</string>
+    <string name="order_number">Order number: %1$s</string>
+    <string name="continue_shopping">Continue shopping</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="signed_in_as">Signed in as %1$s</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="sign_out">Sign out</string>
+</resources>

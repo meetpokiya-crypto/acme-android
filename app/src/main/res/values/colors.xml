@@ -1,0 +1,7 @@
+<resources>
+    <color name="acme_primary">#4F46E5</color>
+    <color name="acme_on_primary">#FFFFFF</color>
+    <color name="acme_error">#B42318</color>
+    <color name="acme_success">#1A7F53</color>
+    <color name="acme_muted">#667085</color>
+</resources>

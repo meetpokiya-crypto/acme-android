@@ -15,7 +15,10 @@ class LoginActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // "Keep me signed in" is gone: every launch starts on the sign-in screen.
+        if (Session.restore(this)) {
+            openProducts()
+            return
+        }
         binding = ActivityLoginBinding.inflate(layoutInflater)
         setContentView(binding.root)
         binding.loginButton.setOnClickListener { signIn() }
@@ -34,7 +37,7 @@ class LoginActivity : AppCompatActivity() {
             showError(error)
             return
         }
-        when (Session.signIn(this, email, password, remember = false)) {
+        when (Session.signIn(this, email, password, binding.rememberSwitch.isChecked)) {
             Session.Result.OK -> openProducts()
             Session.Result.WRONG -> showError(getString(R.string.error_wrong_credentials))
             Session.Result.LOCKED -> showError(getString(R.string.error_locked))

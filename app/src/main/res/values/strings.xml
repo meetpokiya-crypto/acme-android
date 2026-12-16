@@ -40,7 +40,6 @@
     <string name="remove">Remove</string>
     <string name="qty_limit">You can buy at most %1$d of one product.</string>
     <string name="coupon_hint">Coupon code</string>
-    <string name="apply_coupon">Apply</string>
     <string name="coupon_applied">Coupon %1$s applied.</string>
     <string name="coupon_invalid">This coupon code is not valid.</string>
     <string name="subtotal">Subtotal</string>

@@ -3,6 +3,7 @@ package com.acme.shop.ui
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
+import android.view.inputmethod.EditorInfo
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
@@ -34,7 +35,10 @@ class CartActivity : AppCompatActivity() {
         binding.toolbar.setNavigationOnClickListener { finish() }
         binding.cartList.layoutManager = LinearLayoutManager(this)
         binding.cartList.adapter = adapter
-        binding.applyCouponButton.setOnClickListener { applyCoupon() }
+        // The coupon is applied from the keyboard's Done key: the Apply button is gone.
+        binding.couponInput.setOnEditorActionListener { _, actionId, _ ->
+            if (actionId == EditorInfo.IME_ACTION_DONE) { applyCoupon(); true } else false
+        }
         binding.checkoutButton.setOnClickListener { startActivity(Intent(this, CheckoutActivity::class.java)) }
     }
 

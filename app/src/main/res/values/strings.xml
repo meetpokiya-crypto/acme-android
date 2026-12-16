@@ -11,7 +11,7 @@
     <string name="error_email_required">Email is required.</string>
     <string name="error_email_invalid">Enter a valid email address.</string>
     <string name="error_password_required">Password is required.</string>
-    <string name="error_wrong_credentials">That email and password do not match.</string>
+    <string name="error_wrong_credentials">Wrong email or password.</string>
     <string name="error_locked">Too many attempts. Try again later.</string>
 
     <!-- Products -->

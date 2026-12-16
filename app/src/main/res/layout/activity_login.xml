@@ -37,6 +37,13 @@
             android:hint="@string/password_hint"
             android:inputType="textPassword" />
 
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/remember_switch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/gap"
+            android:text="@string/remember_me" />
+
         <TextView
             android:id="@+id/login_error"
             android:layout_width="match_parent"

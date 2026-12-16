@@ -12,8 +12,8 @@ android {
         applicationId = "com.acme.shop"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "1.2-big-removal"
+        versionCode = 1
+        versionName = "1.0"
     }
 
     buildTypes {

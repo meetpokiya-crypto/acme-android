@@ -26,14 +26,6 @@
             android:inputType="textPersonName" />
 
         <EditText
-            android:id="@+id/address_input"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="@dimen/gap"
-            android:hint="@string/address_hint"
-            android:inputType="textPostalAddress" />
-
-        <EditText
             android:id="@+id/card_number_input"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

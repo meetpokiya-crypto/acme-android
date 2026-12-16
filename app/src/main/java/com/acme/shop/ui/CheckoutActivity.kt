@@ -29,7 +29,6 @@ class CheckoutActivity : AppCompatActivity() {
         val card = Validators.digits(binding.cardNumberInput.text.toString())
         val error = when {
             binding.fullNameInput.text.isNullOrBlank() -> getString(R.string.error_name_required)
-            binding.addressInput.text.isNullOrBlank() -> getString(R.string.error_address_required)
             !Validators.isCardNumber(card) -> getString(R.string.error_card_invalid)
             Validators.DECLINED_CARDS.contains(card) -> getString(R.string.error_card_declined)
             else -> null

@@ -4,7 +4,7 @@ import java.util.Locale
 
 /** Prices, coupons, tax and shipping: the same rules as the Acme web shop. */
 object Pricing {
-    const val TAX_RATE = 0.10
+    const val TAX_RATE = 0.08
     const val FREE_SHIPPING_THRESHOLD = 100.0
     const val SHIPPING_FEE = 7.99
 

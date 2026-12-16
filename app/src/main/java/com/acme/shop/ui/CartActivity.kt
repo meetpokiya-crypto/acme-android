@@ -3,9 +3,7 @@ package com.acme.shop.ui
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
-import android.view.inputmethod.EditorInfo
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.acme.shop.R
 import com.acme.shop.data.Cart
@@ -35,24 +33,11 @@ class CartActivity : AppCompatActivity() {
         binding.toolbar.setNavigationOnClickListener { finish() }
         binding.cartList.layoutManager = LinearLayoutManager(this)
         binding.cartList.adapter = adapter
-        // The coupon is applied from the keyboard's Done key: the Apply button is gone.
-        binding.couponInput.setOnEditorActionListener { _, actionId, _ ->
-            if (actionId == EditorInfo.IME_ACTION_DONE) { applyCoupon(); true } else false
-        }
         binding.checkoutButton.setOnClickListener { startActivity(Intent(this, CheckoutActivity::class.java)) }
     }
 
     override fun onResume() {
         super.onResume()
-        render()
-    }
-
-    private fun applyCoupon() {
-        val code = binding.couponInput.text.toString()
-        val ok = Cart.applyCoupon(code)
-        binding.couponMessage.text = if (ok) getString(R.string.coupon_applied, code.trim().uppercase()) else getString(R.string.coupon_invalid)
-        binding.couponMessage.setTextColor(ContextCompat.getColor(this, if (ok) R.color.acme_success else R.color.acme_error))
-        binding.couponMessage.visibility = View.VISIBLE
         render()
     }
 
